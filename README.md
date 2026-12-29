@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/desk.png">
-  <img src="assets/desk.gif" width="100%" alt="Pixel art of a desk at night, with a monitor sorting search results, an espresso, a game controller and a 3D printer">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-desk.png">
+  <img src="assets/night-desk.gif" width="100%" alt="Pixel art of a desk at night, with a monitor sorting search results, an espresso, a game controller and a 3D printer">
 </picture>
 
 Hi, I'm Andrew. I'm a machine learning engineer, currently at Hindsight working on agent memory. I like training small models and contributing to open source projects.
