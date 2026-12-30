@@ -9,4 +9,4 @@ Hi, I'm Andrew. I'm a machine learning engineer, currently at Hindsight working 
 
 **Projects:** [Hindsight](https://github.com/hindsightai/hindsight) · [Pipit](https://github.com/Neeeser/Pipit) · [local-models-mac](https://github.com/Neeeser/local-models-mac) · [Ragworks](https://github.com/Neeeser/Ragworks) · [GameSir firmware](https://github.com/Neeeser/gamesir-g8-plus-firmware)
 
-[X](https://x.com/_Neeeser) · [LinkedIn](https://www.linkedin.com/in/andrew-neeser/) · [Hugging Face](https://huggingface.co/neeeeser) · [Google Scholar](https://scholar.google.com/citations?user=MTTTWnYAAAAJ)
+[neeser.dev](https://neeser.dev) · [X](https://x.com/_Neeeser) · [LinkedIn](https://www.linkedin.com/in/andrew-neeser/) · [Hugging Face](https://huggingface.co/neeeeser) · [Google Scholar](https://scholar.google.com/citations?user=MTTTWnYAAAAJ)
